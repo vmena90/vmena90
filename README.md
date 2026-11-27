@@ -7,6 +7,4 @@ I’m currently working on university web development projects and AI-powered to
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=vmena90&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=vmena90&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vmena90&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
